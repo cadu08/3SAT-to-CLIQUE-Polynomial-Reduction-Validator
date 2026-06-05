@@ -69,8 +69,12 @@ The validator checks:
 - blank lines;
 - arbitrary variable names such as `foo`, `bar123`, and `A`;
 - multiple instances in the same input file;
+- case numbering across several input lines;
+- vertex identifiers restarting from `v1_1` for each new input line;
+- input files with several formulas of different sizes;
 - the official sample input and output;
 - invalid inputs such as empty cells and a number of literals not divisible by 3;
+- invalid data appearing after an earlier valid input line;
 - default execution using `input.csv` and `output.csv`.
 
 ## Interpreting Results
@@ -78,7 +82,7 @@ The validator checks:
 If everything passes, the output ends with something like:
 
 ```text
-12 tests passed.
+16 tests passed.
 ```
 
 If a test fails, the validator prints the first line where the generated CSV
